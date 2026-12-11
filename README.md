@@ -1,6 +1,6 @@
 # Análisis Estadístico y Predicción del Riesgo de Incumplimiento Crediticio
 
-[![Abrir en Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USUARIO/REPOSITORIO/blob/main/notebooks/analisis_riesgo_crediticio.ipynb)
+[![Abrir en Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/1811603c-hiram/analisis-riesgo-incumplimiento-crediticio/blob/main/notebooks/analisis_riesgo_crediticio.ipynb)
 
 ## 1. Descripción
 
